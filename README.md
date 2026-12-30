@@ -5,7 +5,6 @@ A modern and responsive front-end website inspired by Adidas, built using HTML, 
 ---
 
 ## 🚀 Live Demo
-🔗 **View Live Project:** https://abdullahweb79.github.io/Adidas-Front-End/
 <img width="1440" height="2825" alt="Test-desktop-view" src="https://github.com/user-attachments/assets/1b6a1967-607f-4bde-a479-892012e965e5" />
 <img width="330" height="684" alt="Screenshot 2026-02-23 125235" src="https://github.com/user-attachments/assets/694b3d2e-220f-4c08-a3c8-3de401693e69" />
 <img width="1885" height="889" alt="Screenshot 2026-02-24 221128" src="https://github.com/user-attachments/assets/be7ede99-e888-49f0-a48d-bc8768dc9fa8" />
@@ -35,3 +34,10 @@ A modern and responsive front-end website inspired by Adidas, built using HTML, 
 ---
 
 
+
+
+## Live demo
+
+> **Live demo:** [Add the deployed URL here after deployment has completed and the site has been tested.]
+
+This placeholder is intentional. Do not publish an unverified URL. For server-backed applications, deploy the backend and database before adding a public demo link.
