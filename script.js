@@ -8,11 +8,7 @@ closeTopButton?.addEventListener("click", () => {
 function toggleMenu() {
     document.getElementById("nav-links").classList.toggle("active");
 }
-const closeTopButton = document.getElementById("closeTop");
-const topAnnouncementBar = document.getElementById("topBar");
-closeTopButton?.addEventListener("click", () => {
-  if (topAnnouncementBar) topAnnouncementBar.hidden = true;
-});
+
  document.addEventListener("DOMContentLoaded", function () {
   
   const videoModal = document.getElementById("videoModal");
