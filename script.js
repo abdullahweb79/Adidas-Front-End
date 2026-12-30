@@ -1,13 +1,17 @@
 
-document.getElementById("closeTop").addEventListener("click", function() {
-    document.getElementById("topBar").style.display = "none";
+const closeTopButton = document.getElementById("closeTop");
+const topAnnouncementBar = document.getElementById("topBar");
+closeTopButton?.addEventListener("click", () => {
+  if (topAnnouncementBar) topAnnouncementBar.hidden = true;
 });
 
 function toggleMenu() {
     document.getElementById("nav-links").classList.toggle("active");
 }
-document.getElementById("closeTop").addEventListener("click", function() {
-    document.getElementById("topBar").style.display = "none";
+const closeTopButton = document.getElementById("closeTop");
+const topAnnouncementBar = document.getElementById("topBar");
+closeTopButton?.addEventListener("click", () => {
+  if (topAnnouncementBar) topAnnouncementBar.hidden = true;
 });
  document.addEventListener("DOMContentLoaded", function () {
   
